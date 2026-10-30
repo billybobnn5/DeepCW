@@ -12,5 +12,10 @@ import SwiftUI
             ContentView()
         }
         .windowToolbarStyle(.unified)
+        .commands {
+            CommandGroup(replacing: .appInfo) {
+                Button("About DeepCW") { AboutPanel.show() }
+            }
+        }
     }
 }
