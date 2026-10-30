@@ -86,3 +86,7 @@ If you find DeepCW useful, please star and support the [original project](https:
 ### This port
 
 Ported to Swift/macOS by Peter B Marks, VK3TPM, with the help of Claude Code (Anthropic).
+
+## License
+
+MIT License. See [`LICENSE`](LICENSE). The port is © 2026 Peter B Marks. The original decoder and model are © 2026 e04, and that copyright notice is kept as the MIT License requires.
