@@ -12,6 +12,7 @@
 
 /* Begin PBXFileReference section */
 		000000000000000000000120 /* DeepCW.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DeepCW.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		72CF61DD3094759F004560E7 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -35,6 +36,7 @@
 		000000000000000000000001 = {
 			isa = PBXGroup;
 			children = (
+				72CF61DD3094759F004560E7 /* README.md */,
 				000000000000000000000010 /* DeepCW */,
 				000000000000000000000020 /* Products */,
 			);
