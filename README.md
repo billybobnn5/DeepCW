@@ -2,6 +2,8 @@
 
 A native macOS app that decodes Morse code (CW) in real time from any audio input on your Mac, such as a microphone, a USB radio interface or a virtual audio device. It uses a neural network to do the decoding.
 
+![Screenshot](images/screenshot.png)
+
 This app is a Swift port of [**web-deep-cw-decoder**](https://github.com/e04/web-deep-cw-decoder) by **e04**. The decoding method and the neural network model are e04's work. This project brings them to a native macOS app. See [Credits](#credits) below.
 
 ## Features
@@ -83,4 +85,4 @@ If you find DeepCW useful, please star and support the [original project](https:
 
 ### This port
 
-Ported to Swift/macOS by Peter B Marks, with the help of Claude Code (Anthropic).
+Ported to Swift/macOS by Peter B Marks, VK3TPM, with the help of Claude Code (Anthropic).
